@@ -11,7 +11,7 @@ Official Android `.apk` releases for **[ZestMint](https://vercel.app)** — a 10
 * **File Size:** ~2.8 MB
 * **Supported OS:** Android 8.0+
 * **Direct Download:** [Download ZestMint.apk (v1.0.0)](https://github.com)
-* **Web Version:** [https://vercel.app](https://vercel.app)
+* **Web Version:** [https://zestmint.vercel.app]
 
 ---
 
